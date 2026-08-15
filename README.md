@@ -169,15 +169,3 @@ week7-weather-etl-pipeline/
     └── processed/
         └── processed_weather_data.csv
 ```
-
-## Demo Video
-
-Add your video link here after recording:
-
-`DEMO_VIDEO_LINK`
-
-## LinkedIn Post
-
-Add your LinkedIn post link here after publishing:
-
-`LINKEDIN_POST_LINK`
